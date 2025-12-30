@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Performance Dashboard</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <h1>🎓 Student Performance Dashboard</h1>
+
+  <div class="form">
+    <input type="hidden" id="studentId">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="marks" placeholder="Marks (comma separated)">
+    <button onclick="saveStudent()">Save</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Total</th>
+        <th>Average</th>
+        <th>Grade</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+  </table>
+
+  <script src="index.js"></script>
+</body>
+</html>
